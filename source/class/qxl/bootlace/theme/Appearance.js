@@ -6,6 +6,7 @@
  * Besides the appearances of qooxdoo there is `primary-button`, for the main action of a form.
  *
  * @usefont(BootstrapIcons)
+ * @asset(qx/static/blank.gif)
  */
 qx.Theme.define("qxl.bootlace.theme.Appearance", {
   appearances: {
