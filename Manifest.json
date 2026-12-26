@@ -4,7 +4,7 @@
     "name": "Bootlace",
     "summary": "A light and a dark theme",
     "description": "A clean theme for qooxdoo 8 in the style of Shoelace and Bootstrap, in a light and a dark version, with the icons of Bootstrap",
-    "homepage": "https://github.com/cboulanger/bibliograph/tree/main/themes/bootlace",
+    "homepage": "https://github.com/cboulanger/qxl.theme-bootlace",
     "license": "MIT",
     "authors": [],
     "version": "0.1.0"

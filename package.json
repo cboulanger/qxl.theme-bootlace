@@ -1,0 +1,15 @@
+{
+  "name": "qxl.theme-bootlace",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "A light and a dark theme for qooxdoo 8",
+  "scripts": {
+    "build:pages": "node demo/build.js",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "@qooxdoo/framework": "8.0.0-beta.4",
+    "playwright": "1.66.1"
+  }
+}

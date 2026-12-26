@@ -580,6 +580,122 @@ qx.Theme.define("qxl.bootlace.theme.Appearance", {
 
     /*
     ---------------------------------------------------------------------------
+      TREEVIRTUAL, of the package deprecated.qx.ui.list. No lines connect the nodes
+    ---------------------------------------------------------------------------
+    */
+
+    treevirtual: {
+      include: "textfield",
+      alias: "table",
+      style(states, superStyles) {
+        return { padding: [superStyles.padding[0] + 2, superStyles.padding[1] + 1] };
+      }
+    },
+
+    "treevirtual-folder": {
+      style(states) {
+        return {
+          icon: `@BootstrapIcons/${states.opened ? "folder2-open" : "folder"}/14`,
+          opacity: states.drag ? 0.5 : undefined
+        };
+      }
+    },
+
+    "treevirtual-file": {
+      include: "treevirtual-folder",
+      alias: "treevirtual-folder",
+      style() {
+        return { icon: "@BootstrapIcons/file-earmark/14" };
+      }
+    },
+
+    "treevirtual-node-editor-textfield": {
+      include: "textfield",
+      style() {
+        return { decorator: undefined, padding: [2, 2] };
+      }
+    },
+
+    "treevirtual-contract": {
+      style() {
+        return { icon: "@BootstrapIcons/chevron-down/12" };
+      }
+    },
+
+    "treevirtual-only-contract": {
+      style() {
+        return { icon: "@BootstrapIcons/chevron-down/12" };
+      }
+    },
+
+    "treevirtual-start-contract": {
+      style() {
+        return { icon: "@BootstrapIcons/chevron-down/12" };
+      }
+    },
+
+    "treevirtual-end-contract": {
+      style() {
+        return { icon: "@BootstrapIcons/chevron-down/12" };
+      }
+    },
+
+    "treevirtual-cross-contract": {
+      style() {
+        return { icon: "@BootstrapIcons/chevron-down/12" };
+      }
+    },
+
+    "treevirtual-expand": {
+      style() {
+        return { icon: "@BootstrapIcons/chevron-right/12" };
+      }
+    },
+
+    "treevirtual-only-expand": {
+      style() {
+        return { icon: "@BootstrapIcons/chevron-right/12" };
+      }
+    },
+
+    "treevirtual-start-expand": {
+      style() {
+        return { icon: "@BootstrapIcons/chevron-right/12" };
+      }
+    },
+
+    "treevirtual-end-expand": {
+      style() {
+        return { icon: "@BootstrapIcons/chevron-right/12" };
+      }
+    },
+
+    "treevirtual-cross-expand": {
+      style() {
+        return { icon: "@BootstrapIcons/chevron-right/12" };
+      }
+    },
+
+    "treevirtual-line": {
+      style() {
+        return { icon: "qx/static/blank.gif" };
+      }
+    },
+
+    "treevirtual-end": {
+      style() {
+        return { icon: "qx/static/blank.gif" };
+      }
+    },
+
+    "treevirtual-cross": {
+      style() {
+        return { icon: "qx/static/blank.gif" };
+      }
+    },
+
+    /*
+    ---------------------------------------------------------------------------
       MENUS
     ---------------------------------------------------------------------------
     */
